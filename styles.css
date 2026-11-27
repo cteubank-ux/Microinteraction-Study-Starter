@@ -208,6 +208,7 @@ footer {
   left: -40%;
   width: 55%;
   height: 220%;
+  filter: brightness(1.15)
   background: linear-gradient(
     110deg,
     transparent,
@@ -427,7 +428,6 @@ footer {
 
   .action::after {
     display: none;
-    filter: brightness(1.15);
   }
 }
 
@@ -451,10 +451,10 @@ footer {
     box-shadow: none;
   }
 
-  .choice input:checked + label::after {
-    color: HighlightText;
-    background: Highlight;
-  }
+ .choice input:checked + label .choice-status {
+  color: HighlightText;
+  background: Highlight;
+}
 
   .study-header::before,
   .action::after {
