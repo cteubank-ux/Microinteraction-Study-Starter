@@ -4,33 +4,125 @@
         <meta charset="utf-8">
         <title>Microinteraction Study Notes</title>
         <style>
+            :root {
+                --notes-page: #f5f0e6;
+                --notes-paper: #fffdf8;
+                --notes-ink: #332a22;
+                --notes-heading: #5c3828;
+                --notes-accent: #72501d;
+                --notes-line: #d8cbb7;
+            }
+
             body {
-                max-width:78rem;
-                margin:auto;
-                padding:1rem;
-                font:1rem/1.5 Arial,sans-serif;
+            background: var(--notes-page);
+            color: var(--notes-ink);
+            font-family: Georgia, "Times New Roman", serif;
+            line-height: 1.6;
             }
-            h1,h2 {color:#8c1d40;
+
+            header,
+            main,
+            footer {
+            width: min(100% - 2rem, 72rem);
+            margin-inline: auto;
             }
+
+            header {
+            padding-block: 2rem 1.5rem;
+            border-bottom: 3px solid var(--notes-accent);
+            }
+
+            header::before {
+            content: "FIELD NOTES  /  EXPEDITION RECORD";
+            display: block;
+            margin-bottom: 0.75rem;
+            color: var(--notes-accent);
+            font: 700 0.75rem/1.4 Arial, sans-serif;
+            letter-spacing: 0.14em;
+            }
+
+            h1,
+            h2,
+            h3 {
+            color: var(--notes-heading);
+            line-height: 1.2;
+            }
+
+            h1 {
+            font-size: clamp(2rem, 5vw, 3.25rem);
+            }
+
+            h2 {
+            margin-top: 2.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--notes-line);
+            }
+
+            section {
+            margin-block: 1.5rem;
+            padding: clamp(1rem, 3vw, 1.5rem);
+            background: var(--notes-paper);
+            border: 1px solid var(--notes-line);
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 14px rgb(51 42 34 / 7%);
+            }
+
             table {
-                width:100%;
-                border-collapse:collapse;
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--notes-paper);
             }
-            th,td {
-                border:1px solid #999;
-                padding:.55rem;
-                text-align:left;
-                vertical-align:top;
+
+            th,
+            td {
+            padding: 0.75rem;
+            border: 1px solid var(--notes-line);
+            text-align: left;
+            vertical-align: top;
             }
+
             th {
-                background:#8c1d40;
-                color:#fff;
+            background: #ebe1d0;
+            color: var(--notes-heading);
+            font-family: Arial, sans-serif;
+            font-size: 0.9rem;
+            }
+
+            a {
+            color: #674719;
+            text-underline-offset: 0.2em;
+            }
+
+            a:hover {
+            color: #3f2b12;
+            }
+
+            :focus-visible {
+            outline: 3px solid var(--notes-accent);
+            outline-offset: 3px;
+            }
+
+            @media (max-width: 40rem) {
+            header,
+            main,
+            footer {
+                width: min(100% - 1rem, 72rem);
+            }
+
+            section {
+                padding: 1rem;
+            }
+
+            th,
+            td {
+                padding: 0.5rem;
+            }
             }
         </style>
     </head>
     <body>
         <h1>Microinteraction Study Notes</h1>
-        <p><strong>Student:</strong> [Name] &nbsp; <strong>Study context:</strong> [Context]</p>
+        <p><strong>Student:</strong> Chelcie Eubanks &nbsp;</p>
         <h2>1. Purpose and semantic baseline</h2>
         <table>
             <tr>
