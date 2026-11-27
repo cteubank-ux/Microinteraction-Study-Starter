@@ -125,13 +125,67 @@
             td {
                 padding: 0.5rem;
             }
+
+            .eyebrow {
+                color: var(--notes-accent);
+                font-family: Arial, sans-serif;
+                font-size: 0.75rem;
+                font-weight: 700;
+                letter-spacing: 0.14em;
+            }
+
+            .notes-intro {
+                margin-block: 1.5rem;
+                padding: 1.5rem;
+                background: var(--notes-paper);
+                border-left: 4px solid var(--notes-accent);
+                border-radius: 0.5rem;
+            }
             }
         </style>
     </head>
-    <body>
+    
+<body>
+    <header>
+        <p class="eyebrow">ARCHAEOLOGY EXPEDITION / STUDY RECORD</p>
         <h1>Microinteraction Study Notes</h1>
-        <p><strong>Student:</strong> Chelcie Eubanks &nbsp;</p>
-        <h2>1. Purpose and semantic baseline</h2>
+        <p><strong>Student:</strong> Chelcie Eubanks</p>
+    </header>
+
+    <main>
+        <section class="notes-intro">
+            <h2>About This Study</h2>
+
+            <p>
+                The purpose of this microinteraction study is to demonstrate
+                how small interactive details can improve the experience of
+                an archaeology expedition website. The page uses three
+                interaction specimens: an expedition navigation link, a
+                specimen selection radio group, and an expandable field
+                observation.
+            </p>
+
+            <p>
+                Each interaction uses native HTML elements based on its
+                intended purpose. The navigation link uses an anchor element
+                because it moves visitors to another section of the page.
+                The specimen selector uses a fieldset, legend, and labeled
+                radio buttons because visitors should be able to select one
+                specimen from a group of choices. The field observation uses
+                the native details and summary elements because visitors can
+                choose whether to reveal additional information.
+            </p>
+
+            <p>
+                The goal is to make each interaction understandable and
+                usable for both keyboard and pointer users without relying
+                on JavaScript.
+            </p>
+        </section>
+
+        <section>
+            <h2>1. Purpose and Semantic Baseline</h2>
+    
         <table>
             <tr>
                 <th>Specimen</th>
