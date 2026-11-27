@@ -1,12 +1,25 @@
 :root {
-  --brand:#8c1d40;
-  --accent:#ffc627;
-  --ink:#191919;
-  --paper:#fff;
-  --surface:#f4f4f4;
-  --focus:#0077b6;
-  --max:72rem;
-  --space:1rem;
+  color-scheme: light;
+
+  --color-page: #f3ebdd;
+  --color-paper: #fffaf0;
+  --color-paper-dark: #e9ddc8;
+
+  --color-ink: #3d3025;
+  --color-muted: #665646;
+
+  --color-terracotta: #a84e32;
+  --color-terracotta-dark: #76331f;
+
+  --color-sage: #526c4c;
+  --color-sage-light: #e4ecdf;
+
+  --color-border: #b7a58c;
+  --color-focus: #165f79;
+
+  --max-width: 72rem;
+  --space: 1rem;
+  --radius: 0.75rem;
 }
 
 * {
