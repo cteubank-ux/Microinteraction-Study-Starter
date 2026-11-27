@@ -208,7 +208,7 @@ footer {
   left: -40%;
   width: 55%;
   height: 220%;
-  filter: brightness(1.15)
+  filter: brightness(1.15);
   background: linear-gradient(
     110deg,
     transparent,
@@ -281,6 +281,11 @@ footer {
     background-color 180ms ease,
     border-color 180ms ease,
     box-shadow 180ms ease;
+}
+
+.choice label:hover {
+  border-color: var(--color-sage);
+  box-shadow: 0 2px 8px rgb(61 48 37 / 0.12);
 }
 
 .choice-title {
