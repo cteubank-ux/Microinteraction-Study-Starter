@@ -141,6 +141,14 @@ footer {
   margin-bottom: 0.5rem;
 }
 
+.study-header .subtitle {
+  margin-bottom: 1rem;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  font-style: italic;
+  font-weight: 600;
+}
+
 .study-header h1 {
   color: var(--color-ink);
 }
