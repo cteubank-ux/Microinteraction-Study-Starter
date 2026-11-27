@@ -34,22 +34,18 @@ html {
 body {
   margin: 0;
   color: var(--color-ink);
-  background-color: var(--color-page);
 
+  background-color: var(--color-page);
   background-image:
     linear-gradient(
-      90deg,
-      transparent 49.9%,
-      rgb(102 86 70 / 0.045) 50%,
-      transparent 50.1%
+      rgb(243 235 221 / 45%),
+      rgb(243 235 221 / 45%)
     ),
-    linear-gradient(
-      transparent 49.9%,
-      rgb(102 86 70 / 0.045) 50%,
-      transparent 50.1%
-    );
+    url("field-notes-background.png");
 
-  background-size: 32px 32px;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
 
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1rem;
