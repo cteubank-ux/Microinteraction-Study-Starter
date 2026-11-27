@@ -156,12 +156,25 @@ footer {
   padding-bottom: 2rem;
 }
 
-.specimen { 
-  padding:1.25rem; 
-  background:var(--paper); 
-  border:1px solid #ccc; 
-  border-radius:.5rem; 
+.specimen {
+  min-width: 0;
+  padding: clamp(1.25rem, 4vw, 2rem);
+  background: var(--color-paper);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow:
+    0 2px 4px rgb(61 48 37 / 0.06),
+    0 12px 28px rgb(61 48 37 / 0.08);
 }
+
+.specimen-number {
+  margin-bottom: 0.75rem;
+}
+
+.specimen > p:last-child {
+  margin-bottom: 0;
+}
+
 
 .action { 
   display:inline-block; 
