@@ -203,7 +203,47 @@ footer {
 }
 
 .action::after {
-  
+  content: "";
+  position: absolute;
+  z-index: -1;
+
+  top: -60%;
+  left: -40%;
+
+  width: 55%;
+  height: 220%;
+
+  background: linear-gradient(
+    110deg,
+    transparent,
+    rgb(255 255 255 / 0.25),
+    transparent
+  );
+
+  transform: translateX(-180%);
+  transition: transform 250ms ease;
+  pointer-events: none;
+}
+
+.action:hover {
+  background: var(--color-terracotta-dark);
+  box-shadow: 0 5px 0 var(--color-ink);
+  transform: translateY(-2px);
+}
+
+.action:hover::after {
+  transform: translateX(350%);
+}
+
+.action:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 4px;
+}
+
+.action:active {
+  background: var(--color-terracotta-dark);
+  box-shadow: 0 1px 0 var(--color-ink);
+  transform: translateY(2px);
 }
 
 .choices { 
