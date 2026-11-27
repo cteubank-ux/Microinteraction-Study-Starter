@@ -297,8 +297,8 @@ footer {
   box-shadow: inset 4px 0 0 var(--color-sage);
 }
 
-.choice input:checked + label::after {
-  content: "Selected";
+.choice-status {
+  display: none;
   justify-self: start;
   margin-top: 0.5rem;
   padding: 0.1rem 0.5rem;
@@ -308,6 +308,10 @@ footer {
   font-family: Arial, sans-serif;
   font-size: 0.75rem;
   font-weight: 700;
+}
+
+.choice input:checked + label .choice-status {
+  display: inline-block;
 }
 
 .choice input:focus-visible {
