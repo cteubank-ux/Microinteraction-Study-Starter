@@ -176,9 +176,30 @@ footer {
 }
 
 
-.action { 
-  display:inline-block; 
-  padding:.75rem 1rem;  
+.action {
+  position: relative;
+  display: inline-block;
+  isolation: isolate;
+  overflow: hidden;
+
+  padding: 0.8rem 1.2rem;
+
+  color: #fffaf0;
+  background: var(--color-terracotta);
+  border: 2px solid var(--color-terracotta-dark);
+  border-radius: 0.45rem;
+
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+
+  box-shadow: 0 3px 0 var(--color-terracotta-dark);
+
+  transition:
+    background-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
 }
 
 .action::after {
