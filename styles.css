@@ -303,6 +303,38 @@ footer {
   font-size: 0.9rem;
 }
 
+.choice input:checked + label {
+  background: var(--color-sage-light);
+  border-color: var(--color-sage);
+  box-shadow: inset 4px 0 0 var(--color-sage);
+}
+
+.choice input:checked + label::after {
+  content: "Selected";
+  justify-self: start;
+
+  margin-top: 0.5rem;
+  padding: 0.1rem 0.5rem;
+
+  color: #fff;
+  background: var(--color-sage);
+  border-radius: 0.25rem;
+
+  font-family: Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.choice input:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 4px;
+}
+
+.choice input:focus-visible + label {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
 summary { 
   cursor:pointer; 
   font-weight:700; 
