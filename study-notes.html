@@ -340,28 +340,65 @@
                 <th>MDN source</th>
             </tr>
             <tr>
-                <td>Pseudo-element</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[URL]</td>
+                <td><code>.action::after</code></td>
+                <td>
+                    Creates a decorative shine that moves across the expedition
+                    action link when a visitor hovers over it. It adds visual
+                    interest without changing the link's message.
+                </td>
+                <td>
+                    The shine is decorative only. The link text, background,
+                    and functionality remain available if the pseudo-element
+                    is not displayed.
+                </td>
+                <td>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/Pseudo-elements">MDN: Pseudo-elements</a>
+                </td>
             </tr>
             <tr>
-                <td>Effect 1</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[URL]</td>
+                <td><code>linear-gradient()</code> on <code>body</code> and <code>.action::after</code></td>
+                <td>
+                    Adds a translucent cream overlay to the background image
+                    and creates the light streak used for the action link's
+                    decorative shine.
+                </td>
+                <td>
+                    The page has a fallback background color, and the link
+                    remains readable and usable without the gradient effect.
+                </td>
+                <td>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/gradient/linear-gradient">MDN: linear-gradient()</a>
+                </td>
             </tr>
             <tr>
-                <td>Effect 2</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[URL]</td>
+                <td><code>box-shadow</code> on <code>.specimen</code>, <code>.action</code>, and <code>.choice label</code></td>
+                <td>
+                    Creates depth around specimen cards, gives the action link
+                    a raised appearance, and provides additional feedback
+                    when visitors hover over specimen choices.
+                </td>
+                <td>
+                    Borders, text, and background colors still distinguish
+                    the elements if shadows are unavailable.
+                </td>
+                <td>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-shadow">MDN: box-shadow</a>
+                </td>
             </tr>
             <tr>
-                <td>Effect 3</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[URL]</td>
+                <td><code>filter: brightness(1.15)</code> on <code>.action::after</code></td>
+                <td>
+                    Increases the brightness of the decorative shine so it
+                    stands out against the terracotta action link.
+                </td>
+                <td>
+                    The shine can still appear without the brightness
+                    adjustment. The link's text and function do not depend
+                    on the filter.
+                </td>
+                <td>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/filter">MDN: filter</a>
+                </td>
             </tr>
         </table>
         <h2>4. Motion and CSS explanation</h2>
