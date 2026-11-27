@@ -355,6 +355,21 @@ details[open] {
   border-radius: 0.25rem;
 }
 
+details[open] .confirmation {
+  animation: note-arrive 220ms ease-out both;
+}
+
+@keyframes note-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 
 footer { 
   padding-block:2rem; 
