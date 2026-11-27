@@ -193,24 +193,45 @@
                 <th>Native HTML used and why</th>
                 <th>What remains without CSS</th>
             </tr>
-            <tr>
+           <tr>
                 <td>Action</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Navigate to the confirmation section of the expedition page.</td>
+                <td>Anchor (&lt;a&gt;) because it moves the visitor to another page location.</td>
+                <td>
+                    The link remains visible, recognizable, and usable as a
+                    standard HTML link. Visitors can still activate it to navigate
+                    to the confirmation section, even without the decorative
+                    CSS styling.
+                </td>
             </tr>
-            <tr>
+           <tr>
                 <td>Selection/status</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Select one archaeological specimen from a group of choices.</td>
+                <td>
+                    <code>&lt;fieldset&gt;</code>,
+                    <code>&lt;legend&gt;</code>, and radio inputs because they
+                    provide a labeled single-choice group.
+                </td>
+                <td>
+                    The radio buttons and their labels remain visible and usable.
+                    The fieldset and legend still identify the group and explain
+                    what visitors are selecting. The browser's native radio-button
+                    controls allow visitors to make a selection.
+                </td>
             </tr>
             <tr>
                 <td>Disclosure/confirmation</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-            </tr>            
+                <td>Reveal additional field observation information when requested.</td>
+                <td>
+                    <code>&lt;details&gt;</code> and <code>&lt;summary&gt;</code>
+                    because they provide native expandable content.
+                </td>
+                <td>
+                    The summary remains visible and can be activated to expand or
+                    collapse the additional observation information. The browser's
+                    native disclosure controls continue to work without CSS.
+                </td>
+            </tr>        
         </table>
         <h2>2. State map</h2>
         <table>
@@ -222,39 +243,92 @@
             </tr>
             <tr>
                 <td>Default</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Action, selection/status, and disclosure</td>
+                <td>
+                    The Review Field Note link displays its normal terracotta
+                    appearance. The Pottery Fragment radio option is initially
+                    checked. The Trench B7 field observation disclosure starts
+                    closed, with its summary visible.
+                </td>
+                <td>
+                    The link has readable text, the radio button has a native
+                    checked indicator, and the disclosure has a visible summary
+                    and browser-provided disclosure marker.
+                </td>
             </tr>
             <tr>
                 <td>Hover</td>
-                <td>[Response]</td>                    
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Action and selection/status</td>
+                <td>
+                    The Review Field Note link darkens and lifts slightly.
+                    The specimen choice labels change their border and shadow
+                    when the pointer moves over them.
+                </td>
+                <td>
+                    The hover effects provide additional visual feedback.
+                    The link text and radio labels remain available, so the
+                    interaction does not depend on color alone.
+                </td>
             </tr>
             <tr>
                 <td>Focus-visible</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Action, selection/status, and disclosure</td>
+                <td>
+                    A visible 3px outline with a 3px offset appears around
+                    the focused interactive element.
+                </td>
+                <td>
+                    The outline provides a distinct visual boundary around
+                    the focused element. Keyboard users can identify which
+                    control is currently ready for interaction without
+                    relying on color changes alone.
+                </td>
             </tr>
             <tr>
                 <td>Active</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Action and selection/status</td>
+                <td>
+                    While the visitor presses the navigation link or a specimen
+                    choice, the active styling provides brief visual feedback
+                    that the interaction is being pressed.
+                </td>
+                <td>
+                    The pressed interaction remains identifiable through its
+                    visible shape and position changes, rather than relying
+                    only on a color change.
+                </td>
             </tr>
             <tr>
                 <td>Selected/checked</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Selection/status</td>
+                <td>
+                    The selected radio button displays its native checked
+                    indicator, and a "Selected" label appears beside the
+                    chosen specimen. The status label updates when another
+                    specimen is selected.
+                </td>
+                <td>
+                    Selection is communicated through both the native radio
+                    indicator and the visible text label, rather than color
+                    alone.
+                </td>
             </tr>
             <tr>
                 <td>Open and status/result</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Disclosure/confirmation and selection/status</td>
+                <td>
+                    When the visitor activates the Trench B7 summary, the
+                    disclosure expands and reveals the additional field
+                    observation. The selected specimen displays a "Selected"
+                    text label beside its radio choice.
+                </td>
+                <td>
+                    The disclosure uses its native expanded state and visible
+                    content to communicate that it is open. The selection
+                    status is communicated with text as well as the native
+                    checked radio indicator, so neither interaction depends
+                    on color alone.
+                </td>
             </tr>
         </table>
         <h2>3. Effects inventory</h2>
