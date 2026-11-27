@@ -346,10 +346,15 @@ details[open] {
   background: var(--color-sage-light);
 }
 
-.confirmation { 
-  margin-top:.75rem; 
-  padding:1rem; 
+.confirmation {
+  margin-top: 1rem;
+  padding: 1rem;
+  color: var(--color-ink);
+  background: var(--color-paper);
+  border-left: 4px solid var(--color-sage);
+  border-radius: 0.25rem;
 }
+
 
 footer { 
   padding-block:2rem; 
