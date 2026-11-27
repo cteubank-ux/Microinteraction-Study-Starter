@@ -402,11 +402,60 @@
             </tr>
         </table>
         <h2>4. Motion and CSS explanation</h2>
-        <p><strong>Transition 1:</strong> [Selector, trigger, explicit properties, duration/easing, and purpose]</p>
-        <p><strong>Transition 2:</strong> [Selector, trigger, explicit properties, duration/easing, and purpose]</p>
-        <p><strong>Keyframe animation:</strong> [Name, waypoints, trigger, iteration count, and purpose]</p>
-        <p><strong>Why these properties:</strong> [Connect choices to layout/paint/composition.]</p>
-        <p><strong>Reduced-motion alternative:</strong> [What is removed/replaced and how feedback remains.]</p>
+        <p>
+        <strong>Transition 1:</strong>
+        The <code>.action</code> selector applies a transition when a visitor
+        hovers over or presses the expedition action link. It transitions
+        <code>background-color</code>, <code>box-shadow</code>, and
+        <code>transform</code> over 180ms using the ease timing function.
+        On hover, the link darkens and moves slightly upward. When pressed,
+        it moves downward and its shadow becomes smaller, making it appear
+        as though the visitor is pressing a physical button.
+        </p>
+        <p>
+        <strong>Transition 2:</strong>
+        The <code>.choice label</code> selector applies transitions when a
+        visitor hovers over a specimen choice or when its visual state changes.
+        It transitions <code>background-color</code>, <code>border-color</code>,
+        and <code>box-shadow</code> over 180ms using the ease timing function.
+        These properties make the choice labels respond smoothly to interaction.
+        The checked specimen also receives a different background, border, and
+        inset shadow to make the selected option recognizable.
+        </p>
+        <p>
+        <strong>Keyframe animation:</strong>
+        The animation is named <code>note-arrive</code>. It is triggered when
+        the visitor opens the field observation disclosure. At the beginning,
+        the confirmation panel has <code>opacity: 0</code> and is shifted
+        downward by <code>0.5rem</code>. At the end, it reaches
+        <code>opacity: 1</code> and <code>translateY(0)</code>. The animation
+        lasts 220ms and uses the ease-out timing function. It runs once by
+        default. Its purpose is to make the newly revealed observation appear
+        gradually.
+        </p>
+        <p>
+        <strong>Why these properties:</strong>
+        The transitions and animation use visual properties to communicate
+        interaction without changing the page's content or structure. The
+        <code>transform</code> property moves elements visually without
+        changing their normal document layout. The <code>opacity</code>
+        property controls how transparent the confirmation panel appears.
+        Background colors, borders, and shadows provide additional visual
+        feedback when visitors hover over or select an option. These effects
+        help make the interface feel responsive while keeping its content
+        understandable.
+        </p>
+        <p>
+        <strong>Reduced-motion alternative:</strong>
+        The <code>prefers-reduced-motion: reduce</code> media query provides
+        an alternative for visitors who prefer less movement. It reduces
+        animation and transition durations to 0.01ms, limits animations to
+        one iteration, disables smooth scrolling, removes the action link's
+        hover and active movement, and hides the decorative shine effect.
+        Important interaction feedback remains available through visible
+        focus outlines, checked-state indicators, the Selected status text,
+        and the expanded disclosure content.
+        </p>
         <h2>5. Test record</h2>
         <table>
             <tr>
