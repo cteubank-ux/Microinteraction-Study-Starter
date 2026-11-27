@@ -465,37 +465,103 @@
             </tr>
             <tr>
                 <td>Keyboard and focus</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>
+                    Used the Tab key to navigate through the expedition action link,
+                    specimen radio buttons, and field observation disclosure.
+                    All three interactive elements displayed visible focus indicators.
+                    Used the keyboard to select a radio option and open the disclosure.
+                </td>
+                <td>
+                    Passed. Keyboard navigation and operation worked as expected.
+                    Visible focus indicators made it possible to identify the
+                    currently focused element.
+                </td>
             </tr>
             <tr>
                 <td>Pointer and no hover-only information</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>
+                    Hovered over the expedition action link and specimen choices.
+                    The elements showed visual feedback on hover. After selecting
+                    a specimen and moving the pointer away, the selected status
+                    remained visible.
+                </td>
+                <td>
+                    Passed. Pointer feedback was visible, and the selected
+                    specimen remained identified without hover.
+                </td>
             </tr>
-            <tr>
+           <tr>
                 <td>Reduced motion</td>
-                <td>[Response]</td>                    
-                <td>[Response]</td>
+                <td>
+                    Enabled the reduced-motion preference in the browser. The
+                    action link no longer moved on hover or press, and its
+                    decorative shine was removed. Its background still darkened
+                    on hover. Focus indicators, selected status, and the
+                    disclosure continued to work.
+                </td>
+                <td>
+                    Passed. The page reduced motion while preserving useful
+                    interaction feedback and keyboard functionality.
+                </td>
             </tr>
             <tr>
                 <td>Narrow width and 200% zoom</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>
+                    Tested the page at a 320px viewport width and at 200%
+                    browser zoom. Text remained readable, and content and
+                    controls remained visible and usable. No unexpected
+                    horizontal scrolling was observed.
+                </td>
+                <td>
+                    Passed. The page remained usable at the tested narrow
+                    width and zoom level.
+                </td>
             </tr>
             <tr>
                 <td>Effects/CSS unavailable</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>
+                    Temporarily disabled the stylesheet and refreshed the page.
+                    The page content remained available, and the specimen radio
+                    choices and field observation disclosure still worked.
+                </td>
+                <td>
+                    Passed. Essential content and native HTML controls remained
+                    usable without CSS. The visual styling and decorative effects
+                    were unavailable.
+                </td>
             </tr>
-            <tr>
-                <td>Performance recording</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-            </tr>
+          <tr>
+            <td>Performance recording</td>
+            <td>
+                Recorded interactions in Chrome DevTools Performance. No
+                errors appeared, but the hover effect did not visibly change
+                during the recording. The hover effect worked normally when
+                DevTools was closed.
+            </td>
+            <td>
+                Inconclusive. The hover behavior needs another check during
+                recording before drawing a performance conclusion. No errors
+                were observed.
+            </td>
+        </tr>
         </table>
-        <p><strong>Screenshot filenames and what each proves:</strong> [Response]</p>
-        <p><strong>Repair and retest summary:</strong> [Response]</p>
+        <p>
+            <strong>Screenshot filenames and what each proves:</strong>
+            <code>keyboard-focus.png</code> — shows the expedition action link
+            with a visible focus indicator during keyboard navigation.
+            <code>320px.png</code> — shows the page at a 320px
+            viewport width, with content and controls visible and usable.
+        </p>
+
+        <h3>Repairs: Completed an unfinished starter behavior/specimen selection feedback</h3>
+
+        <p><strong>Starter condition:</strong> The starter file marked the selected-state and visible-focus styling for the specimen choices as unfinished.</p>
+
+        <p><strong>Change made:</strong> Added a distinct appearance for the checked radio choice, a visible “Selected” status, and focus indicators for keyboard navigation.</p>
+
+        <p><strong>Verification:</strong> Tested the specimen choices with the keyboard and pointer. The selected choice remained identified after moving the pointer away, and keyboard focus was visible.</p>
+
+<p><strong>Result:</strong> The unfinished selection feedback was implemented and tested. This is documented as completion of a starter behavior, not as a repair of a previously observed browser defect.</p>
         
         <h2>6. AI disclosure</h2>
 
