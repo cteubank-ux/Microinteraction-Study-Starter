@@ -427,6 +427,7 @@ footer {
 
   .action::after {
     display: none;
+    filter: brightness(1.15);
   }
 }
 
