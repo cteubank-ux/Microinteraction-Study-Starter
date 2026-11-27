@@ -371,8 +371,10 @@ details[open] .confirmation {
   }
 }
 
-footer { 
-  padding-block:2rem; 
+footer {
+  padding-block: 1.5rem 3rem;
+  color: var(--color-muted);
+  font-size: 0.9rem;
 }
 
 @media (min-width:48rem) {
